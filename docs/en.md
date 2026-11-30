@@ -23,7 +23,7 @@ The old configuration is backwards compatible with the new package. The only cha
 
 > Laravel Vapor users must set the connection name set to `sqs`. The `sqs` connection is looked for within Vapor Core and this library will not work as expected if you use a different connection name.
 
-```
+```php
   /*
   |--------------------------------------------------------------------------
   | SQS Disk Queue Configuration
@@ -88,7 +88,7 @@ If the attribute cannot be read — a narrow IAM policy, or an SQS emulator that
 
 ### Raising a queue's limit
 
-```
+```bash
 aws sqs set-queue-attributes \
     --queue-url https://sqs.us-east-1.amazonaws.com/your-account-id/your-queue \
     --attributes MaximumMessageSize=1048576
